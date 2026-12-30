@@ -1,0 +1,76 @@
+
+spine_box_big.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bxty
+  rotate: false
+  xy: 393, 120
+  size: 296, 60
+  orig: 298, 62
+  offset: 1, 1
+  index: -1
+light
+  rotate: false
+  xy: 2, 112
+  size: 389, 394
+  orig: 408, 413
+  offset: 18, 1
+  index: -1
+light_4
+  rotate: true
+  xy: 393, 182
+  size: 324, 192
+  orig: 356, 213
+  offset: 16, 0
+  index: -1
+qp
+  rotate: false
+  xy: 2, 19
+  size: 162, 91
+  orig: 164, 93
+  offset: 1, 1
+  index: -1
+sdty
+  rotate: false
+  xy: 2, 2
+  size: 63, 15
+  orig: 65, 17
+  offset: 1, 1
+  index: -1
+sdy
+  rotate: true
+  xy: 587, 202
+  size: 45, 31
+  orig: 47, 33
+  offset: 1, 1
+  index: -1
+sg
+  rotate: false
+  xy: 253, 25
+  size: 297, 85
+  orig: 299, 87
+  offset: 1, 1
+  index: -1
+xg
+  rotate: true
+  xy: 587, 249
+  size: 257, 194
+  orig: 259, 196
+  offset: 1, 1
+  index: -1
+zsd
+  rotate: true
+  xy: 166, 21
+  size: 89, 85
+  orig: 89, 85
+  offset: 0, 0
+  index: -1
+zsd1
+  rotate: true
+  xy: 552, 3
+  size: 115, 36
+  orig: 115, 36
+  offset: 0, 0
+  index: -1

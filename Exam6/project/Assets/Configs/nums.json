@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "index": 1,
+      "image": "A",
+      "color": "#B83131"
+    },
+    {
+      "index": 2,
+      "image": "2",
+      "color": "#764500"
+    },
+    {
+      "index": 3,
+      "image": "3",
+      "color": "#715200"
+    },
+    {
+      "index": 4,
+      "image": "4",
+      "color": "#365D1A"
+    },
+    {
+      "index": 5,
+      "image": "5",
+      "color": "#116049"
+    },
+    {
+      "index": 6,
+      "image": "6",
+      "color": "#E00000"
+    },
+    {
+      "index": 7,
+      "image": "7",
+      "color": "#155579"
+    },
+    {
+      "index": 8,
+      "image": "8",
+      "color": "#224A90"
+    },
+    {
+      "index": 9,
+      "image": "9",
+      "color": "#4B3791"
+    },
+    {
+      "index": 10,
+      "image": "10",
+      "color": "#6F2785"
+    },
+    {
+      "index": 11,
+      "image": "J",
+      "color": "#922966"
+    },
+    {
+      "index": 12,
+      "image": "Q",
+      "color": "#973C53"
+    },
+    {
+      "index": 13,
+      "image": "K",
+      "color": "#25314C"
+    }
+  ]
+}
